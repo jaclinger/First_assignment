@@ -1,0 +1,85 @@
+{ "recipes" : [
+    
+    {  
+    "recipe_name": "Chocy Chippers",
+    "Ingredients" : [
+
+    { "name" : "Butter",
+    "quantity" : "1lb",
+    "notes" : "softened"},
+
+    {"name" : "Brown Sugar",
+    "quantity" : "1 1/2 cups"},
+
+    {"name" : "White Sugar",
+    "quantity" : "1 cup"},
+
+    {"name" : "Eggs",
+    "quantity" : "3"},
+
+    {"name" : "Vanilla",
+    "quantity" : "2 tsp"},
+
+    {"name" : "Baking Soda",
+    "quantity" : "1 1/2 tsp"},
+
+    {"name" : "Salt",
+    "quantity" : "1/2 tsp"},
+
+    {"name" : "Flour",
+    "quantity" : "5 cups",
+    "notes" : "3 cups white, 2 cups whole wheat"},
+
+    {"name" : "Chocolate chips",
+    "quantity" : "2 cups",
+    "notes" : "Semi-sweet"},
+
+    {"name" : "Shredded Coconut",
+    "quantity" : "1-2 cups"}
+],
+"Steps" : ["1. Cream the butter and sugar together, then beat in the eggs and vanilla",
+"2. Mix in salt, soda and flour",
+"3. Add chocolate chips and coconut",
+"4. Bake 8-10 minutes at 350 F"] } ,
+  {  
+    "recipe_name": "Chocy Chippers",
+"Ingredients" : [
+
+    { "name" : "Butter",
+    "quantity" : "1lb",
+    "notes" : "softened"},
+
+    {"name" : "Brown Sugar",
+    "quantity" : "1 1/2 cups"},
+
+    {"name" : "White Sugar",
+    "quantity" : "1 cup"},
+
+    {"name" : "Eggs",
+    "quantity" : "3"},
+
+    {"name" : "Vanilla",
+    "quantity" : "2 tsp"},
+
+    {"name" : "Baking Soda",
+    "quantity" : "1 1/2 tsp"},
+
+    {"name" : "Salt",
+    "quantity" : "1/2 tsp"},
+
+    {"name" : "Flour",
+    "quantity" : "5 cups",
+    "notes" : "3 cups white, 2 cups whole wheat"},
+
+    {"name" : "Chocolate chips",
+    "quantity" : "2 cups",
+    "notes" : "Semi-sweet"},
+
+    {"name" : "Shredded Coconut",
+    "quantity" : "1-2 cups"}
+],
+"Steps" : ["1. Cream the butter and sugar together, then beat in the eggs and vanilla",
+"2. Mix in salt, soda and flour",
+"3. Add chocolate chips and coconut",
+"4. Bake 8-10 minutes at 350 F"] } ] }
+
