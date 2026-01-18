@@ -1,32 +1,22 @@
-import { getParkData } from "./parkService.mjs";
+import { getParkData, parkInfoLinks } from "./parkService.mjs";
+import setHeaderFooter from "./setHeaderFooter.mjs";
+import { mediaCardTemplate } from "./templates.mjs";
 const parkData = getParkData();
 
-document.addEventListener('DOMContentLoaded', () => {
-  // Step 1: Disclaimer
-  const disclaimer = document.querySelector(".disclaimer > a");
-  if (disclaimer) {
-    disclaimer.href = parkData.url;
-    disclaimer.textContent = parkData.fullName;
-  }
+function setParkIntro(data) {
+  const introEl = document.querySelector(".intro");
+  introEl.innerHTML = `<h1>${parkData.fullName}</h1>
+  <p>${parkData.description}</p>`;
+}
 
-  // Step 2: Page title
-  document.title = parkData.fullName;
+function setParkInfoLinks(data) {
+  const infoEl = document.querySelector(".info");
+  // we have multiple links to build...so we map to transform the array of objects into an array of HTML strings.
+  const html = data.map(mediaCardTemplate);
+  // join the array of strings into one string and insert it into the section
+  infoEl.insertAdjacentHTML("afterbegin", html.join(""));
+}
 
-  // Step 3: Hero image
-  const heroBanner = document.querySelector('.hero-banner');
-  if (heroBanner && parkData.images && parkData.images.length > 0) {
-    heroBanner.style.backgroundImage = `url(${parkData.images[0].url})`;
-    heroBanner.style.backgroundSize = 'cover';
-    heroBanner.style.backgroundPosition = 'center';
-    heroBanner.style.height = '350px';
-  }
-
-  // Step 4: Hero text
-  const heroName = document.querySelector('.hero-banner__title');
-  const heroDesignation = document.querySelector('.hero-banner__designation');
-  const heroStates = document.querySelector('.hero-banner__states');
-
-  if (heroName) heroName.textContent = parkData.fullName;
-  if (heroDesignation) heroDesignation.textContent = parkData.designation;
-  if (heroStates) heroStates.textContent = parkData.states;
-});
+setHeaderFooter(parkData);
+setParkIntro(parkData);
+setParkInfoLinks(parkInfoLinks);
